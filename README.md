@@ -51,11 +51,7 @@ I’m a Computer Science Engineering student building applications with LLMs and
 
 [![GitHub contribution activity graph for Aadiii00](https://github-readme-activity-graph.vercel.app/graph?username=Aadiii00&theme=github-compact&hide_border=true)](https://github.com/Aadiii00#js-contribution-activity)
 
-| Contribution streak | Public repository languages |
-| --- | --- |
-| ![GitHub contribution streak for Aadiii00](https://streak-stats.demolab.com/?user=Aadiii00&theme=github-dark-blue&hide_border=true) | ![Most-used languages in Aadiii00’s public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=Aadiii00&layout=compact&theme=github_dark&hide_border=true) |
-
-[Contribution calendar](https://github.com/Aadiii00#js-contribution-activity) · [Public repositories](https://github.com/Aadiii00?tab=repositories)
+[View the current contribution count on GitHub](https://github.com/Aadiii00#js-contribution-activity) · [Public repositories](https://github.com/Aadiii00?tab=repositories)
 
 ## Let’s connect
 
