@@ -1,35 +1,33 @@
-# Aditya B P
+I’m a Computer Science Engineering student building AI applications and full-stack tools, with a focus on LLMs, AI agents, and defensive security. I also create educational content for a 45K+ technology community.
 
-Computer Science Engineering student specializing in **Cybersecurity, Ethical Hacking, Penetration Testing, and Cloud Security**.
+[LinkedIn](https://www.linkedin.com/in/aditya-b-223bb932b/) · [Instagram](https://www.instagram.com/techwithaadii/) · [GitHub](https://github.com/Aadiii00)
 
-Location: Karnataka, India
+## Selected projects
 
-## About Me
-I focus on understanding how systems work, identifying vulnerabilities, and strengthening my skills through hands-on labs, research, and project work. Currently developing a solid foundation in offensive security, web application security, and cloud security.
+| Project | What it does |
+| --- | --- |
+| **NullTrace** | An AI-assisted cyber defense platform that brings endpoint detection, phishing detection, malware investigation, and automated incident response into one workflow. |
+| **KillChain** | An offline Windows event log analyzer that correlates endpoint events, flags suspicious activity, and maps findings to MITRE ATT&CK techniques. |
+| **FixFirst** | A security assessment platform that helps small businesses identify security gaps and detect threats. |
 
-**Open to:** Cybersecurity internships, security research opportunities, open source contributions, and technical collaborations.
+## Technical skills
 
-## Tech Stack
-- **Languages:** Python, C, C++, Java
-- **Frontend:** HTML, CSS, JavaScript
-- **Database:** MySQL
-- **Tools:** Linux, Git, GitHub, Bash, VS Code
-- **Security Tools:** Kali Linux, Burp Suite, Nmap, Metasploit
-- **Machine Learning:** Python, Scikit-learn, Pandas, NumPy
-- **Cloud Computing:** AWS, Cloud Fundamentals
+| Area | Skills and tools |
+| --- | --- |
+| **AI and machine learning** | Generative AI, LLMs, AI agents, prompt engineering, machine learning |
+| **Languages** | Python, JavaScript, TypeScript, Java, SQL |
+| **Full-stack development** | React, Next.js, FastAPI, Node.js, Tailwind CSS, Supabase |
+| **Defensive security** | Endpoint detection, network security, threat intelligence, SIEM, MITRE ATT&CK |
+| **Developer tools** | Git, GitHub, Linux, VS Code, Postman |
 
-## Skills
-- Ethical Hacking
-- Penetration Testing
-- Web Security
-- Network Security
-- Cloud Security
-- Cloud Computing
-- Bug Bounty
-- Machine Learning
+## Achievements
 
-## Certifications (In Progress)
-AWS · Cisco · Oracle · NPTEL
+**4× hackathon winner**
 
-## Connect
-[LinkedIn](https://www.linkedin.com/in/aditya-b-223bb932b) · [Email](mailto:adityapammannavaryt@gmail.com) · [GitHub](https://github.com/Aadiii00)
+- **1st place** at HackArena 1.0
+- **3rd place** at Hackfest 1.0
+- **Top 4** at MedhaDrishti, Yugma 2.0
+
+## GitHub analytics
+
+[Contribution calendar](https://github.com/Aadiii00#js-contribution-activity) · [Public repositories](https://github.com/Aadiii00?tab=repositories)
